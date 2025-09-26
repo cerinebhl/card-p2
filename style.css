@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f5f0;
+    color: #333;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+}
+.top-right {
+    display: flex;
+    gap: 10px;
+}
+.signup {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    padding: 5px 10px;
+}
+.demo-btn {
+    background: #f9b24e;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.login-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    flex: 1;
+    align-items: center;
+}
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px
+    rgba(0, 0, 0, 0.1);
+}
+.login-box h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.login-box p {
+     font-size:20px;
+    margin-bottom: 14px;
+}
+form input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.trouble-link {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #666;
+    text-decoration: none;
+}
+.sign-in-btn {
+    width: 100%;
+    background-color: #f9b24e;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.social-login {
+    text-align: center;
+    margin: 20px 0;
+}
+.social-login .icons button {
+    margin: 0 5px;
+    font-size: 18px;
+    padding: 6px 12px;
+    background: #eee;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.register-text {
+    font-size: 13px;
+    text-align: center;
+}
+.illustration img {
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+    display: block;
+}
+footer {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 40px;
+    color: #999;
+}
+ 
